@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Custom styles */
+.react-datepicker-wrapper {
+  width: 100%;
+}

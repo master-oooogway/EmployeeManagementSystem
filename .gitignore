@@ -1,0 +1,41 @@
+# Node.js / Frontend
+node_modules/
+dist/
+.vite/
+.env.local
+.env.*.local
+
+# VS Code
+.vscode/
+
+# Java / Spring Boot / Backend
+target/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+
+# Maven
+.mvn/
+.settings/
+.idea/
+*.bat
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Others
+*.db
+*.sqlite
+*.bak
+
+# Report Files
+*.doc
+*.docx
+*.pdf
+
+# Screenshots (optional if you don’t want them in Git)
+# Screenshots/
+
